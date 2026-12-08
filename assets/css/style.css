@@ -1,0 +1,15 @@
+* {
+  color: white;
+}
+
+body {
+  background-color: black;
+}
+
+.github-embed {
+  max-width: 1000px;
+  height: 109px;
+  width: 100%;
+  display: block;
+  margin: 30px 0;
+}
